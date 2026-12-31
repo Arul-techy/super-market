@@ -1,0 +1,10 @@
+{
+  "description": "A supermarket POS for Tamil Nadu retailers to manage billing, discounts, GST, held bills, and flexible payments with clear, efficient checkout.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
